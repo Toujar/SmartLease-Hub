@@ -43,7 +43,7 @@ export default function PropertyModal({ isOpen, onClose, onSave, property, isLoa
     description: property?.description || '',
     images: property?.images || [],
     availability: property?.availability ?? true,
-    amenities: property?.amenities || [],
+    amenities: property?.amenities || [],         
   });
   
   const [newAmenity, setNewAmenity] = useState('');
