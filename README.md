@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # SmartLease-Hub - Complete Home Rent Management System
 
 
@@ -250,4 +250,3 @@ For support, email support@rentmanager.com or create an issue in the repository.
 **RentManager** - Simplifying property rental management for the modern world! 🏡✨
 =======
 # SmartLease-Hub
->>>>>>> b998c95805cb7f3d9d0b87ff5ccbb8979a7572fd
