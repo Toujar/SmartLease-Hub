@@ -1,4 +1,6 @@
-# RentManager - Complete Home Rent Management System
+<<<<<<< HEAD
+# SmartLease-Hub - Complete Home Rent Management System
+
 
 A comprehensive property rental management system built with Next.js, MongoDB, and Tailwind CSS. Features separate dashboards for property owners and tenants with complete CRUD operations, payment processing, and real-time notifications.
 
@@ -246,3 +248,6 @@ For support, email support@rentmanager.com or create an issue in the repository.
 ---
 
 **RentManager** - Simplifying property rental management for the modern world! 🏡✨
+=======
+# SmartLease-Hub
+>>>>>>> b998c95805cb7f3d9d0b87ff5ccbb8979a7572fd
